@@ -1,0 +1,17 @@
+export const endpoints = {
+  login: "/auth/login",
+  me: "/auth/me",
+  logout: "/auth/logout",
+  dashboard: "/admin/dashboard",
+  users: "/admin/users",
+  providers: "/admin/providers",
+  pendingProviders: "/admin/providers/pending",
+  bookings: "/admin/bookings",
+  categories: "/admin/categories",
+  reviews: "/admin/reviews",
+  payments: "/admin/payments",
+  revenue: "/admin/revenue",
+  complaints: "/admin/complaints",
+  featuredProviders: "/admin/featured-providers",
+  subscriptions: "/admin/subscriptions",
+};
